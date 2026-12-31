@@ -1,0 +1,41 @@
+@Insait_Access_HostAddress = http://127.0.0.1:5000
+@ApiKey = REPLACE_WITH_YOUR_API_KEY
+
+GET {{Insait_Access_HostAddress}}/
+Accept: text/html
+
+###
+
+GET {{Insait_Access_HostAddress}}/health
+Accept: application/json
+
+###
+
+GET {{Insait_Access_HostAddress}}/users
+Accept: application/json
+X-API-Key: {{ApiKey}}
+
+###
+
+POST {{Insait_Access_HostAddress}}/users
+Content-Type: application/json
+X-API-Key: {{ApiKey}}
+
+{
+  "name": "Alice Carter",
+  "email": "alice@example.com",
+  "password": "StrongPassword123!",
+  "role": "Admin"
+}
+
+###
+
+POST {{Insait_Access_HostAddress}}/login
+Content-Type: application/json
+
+{
+  "email": "alice@example.com",
+  "password": "StrongPassword123!"
+}
+
+###

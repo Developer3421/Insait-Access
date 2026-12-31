@@ -1,0 +1,53 @@
+# Build outputs and intermediate folders
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Pp]ublish/
+[Ll]og/
+[Ll]ogs/
+[Tt]est[Rr]esults/
+
+# Compiled binaries, symbols, and archives (distributed via GitHub Releases, never tracked in git)
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+*.exp
+*.ilk
+*.iobj
+*.ipdb
+*.nupkg
+*.snupkg
+*.zip
+*.tar.gz
+
+# Visual Studio / Rider / VS Code user state
+.vs/
+.idea/
+.vscode/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.DotSettings.user
+
+# Runtime data, atomic temp files, and application logs
+users.dat
+users.dat.*.tmp
+*.dat
+*.tmp
+*.bak
+app.log
+*.log
+
+# Local environment and secrets
+.env
+.env.*
+appsettings.Local.json
+
+# OS metadata
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
